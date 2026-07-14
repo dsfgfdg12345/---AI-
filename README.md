@@ -1,4 +1,4 @@
-# ---AI-
+# 梗直哥瞿炜-机器学习必修课：经典AI算法与编程实战
 - [大型资源站xingkeit.top](http://xingkeit.top/)
 
 
